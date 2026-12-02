@@ -6,6 +6,8 @@ An authoring and research workspace for a tabletop RPG setting in the biblical w
 
 ## Start here
 
+AI collaborators should begin with [AGENTS.md](AGENTS.md), then follow the governing documents and current research records below.
+
 1. [PROJECT-INSTRUCTIONS.md](PROJECT-INSTRUCTIONS.md) — governing operating rules for people and AI collaborators.
 2. [docs/PROJECT-PROFILE.md](docs/PROJECT-PROFILE.md) — aims, boundaries, working assumptions, and open creative choices.
 3. [docs/CANON-AND-SOURCE-MODEL.md](docs/CANON-AND-SOURCE-MODEL.md) — authority, provenance, and canon distinctions.
