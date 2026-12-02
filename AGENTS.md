@@ -8,7 +8,7 @@ Before substantial work, read `PROJECT-INSTRUCTIONS.md` (governing policy and pr
 
 ## Mandatory source-first boundary
 
-Follow the active source-first directive (PROC-004) in PROJECT-INSTRUCTIONS. While it remains active, continue bounded historical, scriptural and mythological source research; do not advance to creative synthesis, harmonization, substantive lore decisions or speculative supernatural/technical mechanisms without the author's explicit override. Ordinary source reading does not require repeated approval.
+Follow the active source-first directive (PROC-004) in PROJECT-INSTRUCTIONS. While it remains active, continue bounded historical, scriptural and mythological source research; keep conclusions at the evidence level. Defer creative synthesis and any preference among fictional alternatives until the author explicitly authorizes adjudication. Ordinary source reading does not require repeated approval.
 
 Use the research roadmap, source coverage map and dive index for the current checkpoint, rather than older README summaries. Do not treat a completed bounded reading pass as exhaustive manuscript or historical-source coverage.
 
@@ -16,7 +16,7 @@ Use the research roadmap, source coverage map and dive index for the current che
 
 | Assignment | Required entry points |
 |---|---|
-| Resume or scope research | `research/RESEARCH-ROADMAP.md`, `research/SOURCE-COVERAGE-MAP.md`, `development/DIVE-INDEX.md`, applicable current dive audit and research records |
+| Resume or scope research | `research/RESEARCH-ROADMAP.md`, `research/SOURCE-COVERAGE-MAP.md`, `development/DIVE-INDEX.md`, active dive audit and relevant dossier. Cross-check these records and use the locator rules in PROJECT-INSTRUCTIONS.md. |
 | Source and claim registration | `sources/SOURCE-REGISTER.md`, `sources/SOURCE-ENTRY-TEMPLATE.md`, `research/SOURCE-AND-CLAIM-REGISTER.md`, `research/MODERN-CONTAMINATION-LOG.md` |
 | Approved foundations and open choices | `canon/SETTING-FOUNDATIONS.md`, `development/DECISION-LOG.md`, `development/OPEN-QUESTIONS.md` |
 | Formal development (subject to source-first hold) | `development/DEEP-DIVE-PROTOCOL.md`, `development/DIVE-INDEX.md`, `development/IDEA-INBOX.md` |
