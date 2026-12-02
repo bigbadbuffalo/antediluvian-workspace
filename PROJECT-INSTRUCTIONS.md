@@ -56,7 +56,7 @@ This is approved high-level direction, not license to auto-invent detailed lore.
 
 - First exhaust the **identifiable corpus of materially relevant ancient and historically attested traditions**, including lesser-known variants, earlier manuscripts, and explicitly dated later reception. "Exhaust" means documented breadth and reasonable diminishing returns, **not** a promise that every lost or inaccessible text can be read.
 - Track each family as inventoried / primary text checked / critical witness checked / reception checked / gaps remaining. Treat inaccessible full editions or untranslated fragments as gaps rather than completed research.
-- No new substantive lore DECISION, fictional harmonization or supernatural/technical mechanism while this phase is active, unless the author explicitly overrides this hold. Research may record questions and neutral implications; even speculative worldbuilding workshop work is deferred by default.
+- No new substantive lore DECISION, fictional harmonization or supernatural/technical mechanism while this phase is active, unless the author explicitly overrides this hold. Research may document evidence, competing interpretations, unresolved questions and neutral implications. Assess the strength of historical and scholarly evidence on its own terms. While the hold is active, do not select, rank, endorse or recommend a preferred fictional explanation, supernatural mechanism, theological resolution or technological model, including as a preference for a future workshop, unless the author explicitly authorizes creative adjudication.
 - Historical/mythological source passes come **before** modern conspiracy interpretations or creative syntheses; modern ideas and fiction retain their existing separate labels.
 - Continue automatically through bounded research packages; this hold is not a request for confirmation at each new source.
 
@@ -72,6 +72,8 @@ Mark outcomes **DECISION / IDEA / QUESTION / REJECT**. Only approved DECISION ma
 Review relevant [development/IDEA-INBOX.md](development/IDEA-INBOX.md) before a new dive. If important inspirations or analogues were not already provided, invite author input before finalizing an inspiration-sensitive scope; otherwise proceed.
 
 ## Research execution
+
+Before resuming research, cross-check the current roadmap, source coverage map, active dive audit and relevant dossier. In the checkpoint, transcribe the manuscript identifier, fragment, column or line, passage and edition locator exactly as the consulted source gives them. Attribute each proposed mapping and numbering convention to its own editor or catalogue. Keep competing placements distinct. If the available record does not connect a fragment to a passage or establish an exact locator, mark that detail unverified and name the evidence needed to resolve it.
 
 - Start from the exact primary passage, document/fragment ID or source edition whenever possible.
 - Preserve **exact pinpoint reference** and usable bibliography, plus verified URL/edition when available.

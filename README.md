@@ -6,6 +6,8 @@ An authoring and research workspace for a tabletop RPG setting in the biblical w
 
 ## Start here
 
+AI collaborators should begin with [AGENTS.md](AGENTS.md), then follow the governing documents and current research records below.
+
 1. [PROJECT-INSTRUCTIONS.md](PROJECT-INSTRUCTIONS.md) — governing operating rules for people and AI collaborators.
 2. [docs/PROJECT-PROFILE.md](docs/PROJECT-PROFILE.md) — aims, boundaries, working assumptions, and open creative choices.
 3. [docs/CANON-AND-SOURCE-MODEL.md](docs/CANON-AND-SOURCE-MODEL.md) — authority, provenance, and canon distinctions.
@@ -36,9 +38,6 @@ Sources are not interchangeable. “Ancient and attested,” “historically pro
 
 ## Current research and immediate next step
 
-Pass 1 preserves **19 source records with explicit verification limits, 44 claims, a humanity dossier, chronology/comparison matrices, 12 contamination controls and eight IDEA clusters**. Bibliography-only records are not represented as texts read. No canon article or approved lore decision changed.
+The [research roadmap](research/RESEARCH-ROADMAP.md), [source coverage map](research/SOURCE-COVERAGE-MAP.md), and [dive index](development/DIVE-INDEX.md) maintain the current research state, outstanding witness checks, and exact next package. Follow those records rather than an older README checkpoint. Pass 1's bounded biblical baseline is historical context, not a claim that all ancient witnesses were exhausted.
 
-Next is **Pass 2A: Book of Watchers**, with the [exact work package and unresolved technical refinements](development/dives/001-biblical-humanity/04-audit.md). Continue routine source work without requiring workshop decisions first. The formal Dive 001 remains open at REVIEW for any future author selection.
-
-Follow the staged [research roadmap](research/RESEARCH-ROADMAP.md); preserve citations in the [source register](sources/SOURCE-REGISTER.md) and [claim register](research/SOURCE-AND-CLAIM-REGISTER.md). Research does not create canon; only approved decisions do.
-
+Preserve citations in the [source register](sources/SOURCE-REGISTER.md) and [claim register](research/SOURCE-AND-CLAIM-REGISTER.md). Continue routine source research under the source-first directive in PROJECT-INSTRUCTIONS.md; no new creative adjudication or setting canon follows automatically from a research pass.

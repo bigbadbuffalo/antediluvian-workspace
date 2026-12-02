@@ -15,7 +15,7 @@ Proposed future folders as needed: biblical-texts/, enochic/, mesopotamian/, rec
 
 Use citations and uncertainty; separate direct textual testimony, interpretation, independent historical evidence and setting speculation.
 
-**Resume:** [Dive 001 audit and exact Pass 2A package](../development/dives/001-biblical-humanity/04-audit.md). No canon was created by Pass 1. Earliest-fragment and full apparatus refinements remain documented, not silently completed.
+**Resume:** use the [research roadmap](RESEARCH-ROADMAP.md), [source coverage map](SOURCE-COVERAGE-MAP.md), and [dive index](../development/DIVE-INDEX.md) for the current package and exact checkpoint. The [Dive 001 audit](../development/dives/001-biblical-humanity/04-audit.md) preserves the earlier Pass 2A handoff as historical context. No canon was created by Pass 1. Earliest-fragment and full apparatus refinements remain documented, not silently completed.
 
 
 - [SOURCE-COVERAGE-MAP.md](SOURCE-COVERAGE-MAP.md): source-first breadth map, coverage states and completion criteria.
